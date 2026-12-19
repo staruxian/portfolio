@@ -1,8 +1,6 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+import BaseHead from "../components/BaseHead.astro";
+import { SITE_TITLE, SITE_DESCRIPTION, EMAIL, GITHUB, TELEGRAM } from "../consts";
 ---
 
 <!doctype html>
@@ -11,40 +9,220 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
 	</head>
 	<body>
-		<Header />
+		<header class="hero">
+			<div class="wrap bar mono">
+				<a href="/">KZ — Portfolio</a>
+				<nav aria-label="Sections">
+					<a href="#work">01 Work</a>
+					<a href="#experience">02 Experience</a>
+					<a href="#recognition">03 Recognition</a>
+					<a href="#about">04 About</a>
+					<a href="#contact">05 Contact</a>
+				</nav>
+			</div>
+			<div class="wrap hero-main">
+				<h1>Build<br />things<br />that run.</h1>
+			</div>
+			<div class="wrap">
+				<div class="hero-foot">
+					<div><span class="mono">Name</span><strong>Khurshed Ziyovaddinov</strong></div>
+					<div><span class="mono">Based in</span><strong>Samarkand, UZ</strong></div>
+					<div><span class="mono">Works on</span><strong>Backend · Linux · AI · Hardware</strong></div>
+				</div>
+			</div>
+		</header>
+
 		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to <a href="https://docs.astro.build/"
-					>read the docs
-				</a> or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out <a
-					href="https://github.com/Charca/astro-blog-template"
-					>astro-blog-template
-				</a> by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
+			<!-- 01 WORK -->
+			<section id="work">
+				<div class="wrap">
+					<div class="sec-head mono"><span>01 / Selected work</span><span>2026</span></div>
+					<h2>Traffic<br />Vision</h2>
+					<p class="lede">AI that sees a crash and calls the ambulance.</p>
+
+					<div class="stats">
+						<div class="stat hot"><b>1st</b><span class="mono">Hackathon winner</span></div>
+						<div class="stat"><b>$1000</b><span class="mono">Prize</span></div>
+						<div class="stat"><b>Oct ’26</b><span class="mono">World Summit, Samarkand</span></div>
+					</div>
+
+					<div class="block grid">
+						<div class="label mono">Problem</div>
+						<div class="body">
+							<p>
+								After a road crash, the first minutes matter most, but help only starts once someone notices
+								and calls. Cameras already watch the roads. Nobody is watching the cameras.
+							</p>
+						</div>
+					</div>
+
+					<div class="block grid">
+						<div class="label mono">How it works</div>
+						<div class="body" style="max-width:none">
+							<p>
+								Traffic Vision reads live camera video, detects crashes with a YOLO model and sends an alert
+								straight to an operator, who can dispatch an ambulance.
+							</p>
+							<div class="pipe" role="img" aria-label="Camera feed, then YOLO detection, then Telegram alert, then operator dashboard">
+								<div><span class="n mono">01</span><strong>Camera</strong><span>Live road video</span></div>
+								<div><span class="n mono">02</span><strong>YOLO</strong><span>Detects the crash</span></div>
+								<div><span class="n mono">03</span><strong>Alert</strong><span>Telegram, instantly</span></div>
+								<div><span class="n mono">04</span><strong>Dashboard</strong><span>Operator sends help</span></div>
+							</div>
+						</div>
+					</div>
+
+					<div class="block grid">
+						<div class="label mono">My role</div>
+						<div class="body">
+							<p>
+								Team project. I designed the system architecture and built the website and the operator
+								dashboard. I presented it alone at the Investments in Child Welfare World Summit in
+								Samarkand, 21–22 October 2026.
+							</p>
+						</div>
+					</div>
+
+					<div class="block grid">
+						<div class="label mono">Stack</div>
+						<div class="body">
+							<ul class="tags mono">
+								<li>Python</li>
+								<li>YOLO</li>
+								<li>Computer vision</li>
+								<li>Telegram alerts</li>
+								<li>Web dashboard</li>
+							</ul>
+						</div>
+					</div>
+
+					<div style="padding-bottom: clamp(2rem, 5vw, 4rem)">
+						<a class="big-link" href="https://github.com/Zzior/traffic-vision" target="_blank" rel="noopener">
+							<span>View the code on GitHub</span><span class="arrow" aria-hidden="true">↗</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- 02 EXPERIENCE -->
+			<section id="experience">
+				<div class="wrap">
+					<div class="sec-head mono"><span>02 / Experience</span><span>Work</span></div>
+					<h2>Experience</h2>
+					<div class="rows">
+						<div class="row">
+							<div class="when mono">Summer 2026</div>
+							<div class="what">
+								<h3>Intern — Venons</h3>
+								<p>Paid internship at the company behind the Vsales sales platform. Shipped UI updates and set up a Docker CI/CD pipeline.</p>
+							</div>
+							<div class="where mono">Docker · CI/CD · UI</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 03 RECOGNITION -->
+			<section id="recognition">
+				<div class="wrap">
+					<div class="sec-head mono"><span>03 / Recognition</span><span>2025–2026</span></div>
+					<h2>Recognition</h2>
+					<div class="rows">
+						<div class="row">
+							<div class="when mono">2026</div>
+							<div class="what">
+								<h3>1st place, hackathon</h3>
+								<p>Traffic Vision won, with a $1000 prize.</p>
+							</div>
+							<div class="where mono">Samarkand</div>
+						</div>
+						<div class="row">
+							<div class="when mono">Oct 2026</div>
+							<div class="what">
+								<h3>Speaker, World Summit</h3>
+								<p>Sole presenter of Traffic Vision at Investments in Child Welfare.</p>
+							</div>
+							<div class="where mono">Samarkand</div>
+						</div>
+						<div class="row">
+							<div class="when mono">Nov 2025</div>
+							<div class="what">
+								<h3>Five Million AI Leaders</h3>
+								<p>Selected by my school to attend the launch of Uzbekistan’s national AI initiative.</p>
+							</div>
+							<div class="where mono">Tashkent</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 04 ABOUT -->
+			<section id="about">
+				<div class="wrap">
+					<div class="sec-head mono"><span>04 / About</span><span>Khurshed</span></div>
+					<h2>About</h2>
+					<div class="grid about">
+						<div class="photo">
+							<img src="/khurshed.jpg" alt="Khurshed Ziyovaddinov" width="420" height="560" />
+						</div>
+						<div class="about-text">
+							<p>
+								I’m Khurshed, a student at Samarkand Presidential School doing CIE A-Levels in Computer
+								Science, Mathematics and Physics.
+							</p>
+							<p>
+								I like systems: backends, Linux and the hardware underneath. I’d rather build my own tools
+								than stack frameworks, and I daily-drive Arch.
+							</p>
+							<div class="facts">
+								<div><span class="mono">Studying</span><strong>CS · Maths · Physics</strong></div>
+								<div><span class="mono">Runs</span><strong>Arch Linux</strong></div>
+								<div><span class="mono">Speaks</span><strong>EN · RU · UZ · TJ</strong></div>
+								<div><span class="mono">From</span><strong>Samarkand, Uzbekistan</strong></div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 05 CONTACT -->
+			<section id="contact" class="contact">
+				<div class="wrap">
+					<div class="sec-head mono"><span>05 / Contact</span><span>Say hi</span></div>
+					<h2>Let’s<br />talk.</h2>
+					<button class="email" id="email" type="button" data-email={EMAIL} aria-label={`Copy email address ${EMAIL}`}>{EMAIL}</button>
+					<div class="email-hint mono">
+						<span id="email-status" aria-live="polite">Click to copy</span>
+						<a href={`mailto:${EMAIL}`}>Or open mail ↗</a>
+					</div>
+					<div class="socials">
+						<a href={GITHUB} target="_blank" rel="noopener"><span>GitHub</span><span class="mono">@staruxian ↗</span></a>
+						<a href={TELEGRAM} target="_blank" rel="noopener"><span>Telegram</span><span class="mono">@staruxian ↗</span></a>
+					</div>
+				</div>
+			</section>
 		</main>
-		<Footer />
+
+		<footer class="wrap mono">
+			<span>© 2026 Khurshed Ziyovaddinov</span>
+			<span>Built with Astro · Hosted on Cloudflare</span>
+		</footer>
+
+		<script>
+			const btn = document.getElementById("email") as HTMLButtonElement | null;
+			const status = document.getElementById("email-status");
+			btn?.addEventListener("click", async () => {
+				const email = btn.dataset.email ?? "";
+				try {
+					await navigator.clipboard.writeText(email);
+					if (status) status.textContent = "Copied ✓";
+				} catch {
+					window.location.href = `mailto:${email}`;
+				}
+				setTimeout(() => {
+					if (status) status.textContent = "Click to copy";
+				}, 2000);
+			});
+		</script>
 	</body>
 </html>
